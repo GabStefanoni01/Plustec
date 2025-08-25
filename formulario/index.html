@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Atendimento</title>
+</head>
+
+<body>
+    <div class="box">
+        <div class="img-box">
+            <img src="img/atendimento.png">
+        </div>
+        <div class="form-box">
+            <h2>Solicite seu Atendimento Aqui!</h2>
+            <form id="form" action="/salvar-dados" method="POST">
+                <div class="input-group">
+                    <label for="nome"> Nome Completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite o seu nome completo" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite o seu email" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="telefone">Celular</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="Digite o seu celular" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="cep">CEP</label>
+                    <input type="text" id="cep" name="cep" placeholder="Digite seu CEP" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="brand">Marca:</label>
+                    <select id="brand" name="brand" required>
+                        <option value="">Selecione a marca do seu produto</option>
+                        <option>Electrolux</option>
+                        <option>Continental</option>
+                        <!-- Adicione as opções de marcas aqui -->
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="status">Seu produto está:</label>
+                    <select id="status" name="status" required>
+                        <option value="">Classifique o seu tipo de atendimento</option>
+                        <option>Dentro da garantia</option>
+                        <option>Fora da garantia</option>
+                        <!-- Adicione as opções de status aqui -->
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <button type="submit">Solicitar Atendimento</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

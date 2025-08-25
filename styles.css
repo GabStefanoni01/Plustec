@@ -1,0 +1,423 @@
+/* Estilos Gerais */
+body {
+    font-family: Arial, sans-serif;
+    margin: auto;
+    padding: 0;
+    background-color: #ffffff; /* Branco como cor secundária */
+}
+
+/* Cabeçalho */
+header {
+    background-color: #ffffff; /* Azul Primário */
+    color: #060644;
+    padding: 0.5rem 1rem;
+}
+
+.navbar {
+    background-color: #011e41; /* Azul Primário */
+    color: #060644;
+}
+.bg-dark {
+    background-color: #ffffff !important;
+}
+
+.navbar-brand img {
+    max-height: 110px;
+}
+
+.navbar-nav .nav-link {
+    color: #011e41 !important;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f8a000 !important; /* Laranja para hover */
+}
+
+.navbar-nav .nav-item {
+    margin: 0 20px;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: #011e41; /* Azul Primário */
+    border-color: #011e41;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #f8a000; /* Laranja para hover */
+    border-color: #f8a000;
+    color: #ffffff;
+}
+
+.btn-outline-primary {
+    border-color: #011e41; /* Azul Primário */
+    color: #011e41;
+}
+
+.btn-outline-primary:hover {
+    background-color: #f8a000; /* Laranja para hover */
+    color: #ffffff;
+}
+
+/* Carrossel */
+.carousel-item img {
+    width: 100%;
+    height: auto;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #f8a000; /* Laranja para ícones de navegação */
+}
+
+/* Seções */
+section {
+    padding: 60px 0;
+}
+
+section.bg-light {
+    background-color: #f8f9fa; /* Cor leve para seções */
+}
+
+/* Cards de Produtos */
+.card {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* Rodapé */
+footer {
+    background-color: #011e41; /* Azul Primário */
+    color: #ffffff;
+    padding: 40px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: left;
+    padding: 0 20px;
+}
+
+.footer-section {
+    flex: 1;
+    padding: 10px;
+    min-width: 200px;
+}
+
+.footer-section h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.footer-section p, .footer-section a {
+    color: #ffffff;
+}
+
+.footer-section a {
+    text-decoration: none;
+}
+
+.footer-section a:hover {
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    background-color: #011e41;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.social-icons a {
+    color: #ffffff;
+    margin: 0 10px;
+    font-size: 1.5rem;
+}
+
+.social-icons a:hover {
+    color: #f8a000; /* Laranja para hover */
+}
+
+.iframe-map {
+    border: 0;
+    width: 100%;
+    height: 150px;
+}
+
+
+/* Botões no Cabeçalho */
+.user-registration, .atendimento {
+    margin: 0 10px;
+}
+
+.user-registration a, .atendimento a {
+    color: #ffffff;
+    font-size: 1.5rem;
+}
+
+.user-registration a:hover, .atendimento a:hover {
+    color: #f8a000; /* Laranja para hover */
+}
+.servicos {
+    background-color: #f5f5f5;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.servicos h2 {
+    font-size: 2.5em;
+    color: #011e41;
+    margin-bottom: 20px;
+}
+
+.services-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service {
+    background-color: #fff;
+    color: #011e41;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    max-width: 250px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.service img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 15px;
+}
+
+.service h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.service p {
+    font-size: 14px;
+}
+.product-display {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    text-align: center;
+    background-color: #fff;
+    flex: 1 0 calc(25% - 20px); /* Flex-basis for 4 items per row with 20px gap */
+    max-width: calc(25% - 20px);
+    box-sizing: border-box;
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+}
+
+.product p {
+    margin: 8px 0;
+    color: #000;
+}
+
+.product button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #28a745;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.product img:hover {
+    opacity: 0.8;
+}
+
+/* Responsividade */
+@media (max-width: 1200px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-section {
+        flex: none;
+        width: 100%;
+    }
+}
+
+@media (max-width: 992px) {
+    .navbar-brand img {
+        height: 40px; /* Reduz a altura do logo em telas médias */
+    }
+
+    .navbar-nav {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-item {
+        margin-bottom: 10px;
+    }
+
+    .footer-container {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar-toggler {
+        display: block;
+    }
+
+    .navbar-collapse {
+        display: none;
+    }
+
+    .navbar-toggler.collapsed + .navbar-collapse {
+        display: block;
+    }
+
+    .footer-section {
+        padding: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar-brand img {
+        height: 30px; /* Reduz a altura do logo em telas pequenas */
+    }
+
+    .footer-section h2 {
+        font-size: 18px;
+    }
+
+    .footer-section p {
+        font-size: 14px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+}
+
+/* Seção de Depoimentos */
+.testimonials {
+    background-color: #f8f9fa; /* Cor de fundo opcional */
+}
+
+.testimonial-card {
+    border: 1px solid #dee2e6; /* Borda do card */
+    border-radius: 8px; /* Bordas arredondadas */
+    overflow: hidden; /* Oculta o conteúdo que sai do card */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra do card */
+    transition: box-shadow 0.3s ease; /* Transição suave para hover */
+}
+
+.testimonial-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); /* Sombra mais intensa ao passar o mouse */
+}
+
+.testimonial-content {
+    padding: 20px;
+}
+
+.testimonial-text {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.testimonial-author {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #007bff; /* Cor do texto do autor */
+}
+
+@media (max-width: 768px) {
+    .testimonial-card {
+        margin-bottom: 20px;
+    }
+}
+/* Estilo do botão para abrir o menu lateral */
+.openbtn {
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #25D366; /* Cor de fundo do botão */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+/* Estilo do menu lateral */
+.sidenav {
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    right: 0;
+    background-color: #111;
+    overflow-x: hidden;
+    transition: 0.5s;
+    padding-top: 60px;
+}
+
+.sidenav a {
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    color: #f1f1f1;
+}
+
+.sidenav .closebtn {
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
+@media screen and (max-height: 450px) {
+    .sidenav {padding-top: 15px;}
+    .sidenav a {font-size: 18px;}
+}
+
+

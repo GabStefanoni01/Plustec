@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plustec Assistência Técnica - Peças</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="img/icon.png" type="image/x-icon" />
+    <style>
+        /* Adiciona uma animação ao ícone */
+        @keyframes float {
+            0% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+
+        .whatsapp-icon {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 60px; /* Ajuste o tamanho do ícone conforme necessário */
+            height: 60px;
+            background-color: #25D366; /* Cor de fundo verde do WhatsApp */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            animation: float 3s ease-in-out infinite;
+            cursor: pointer;
+            z-index: 1000; /* Garante que o ícone fique acima de outros elementos */
+        }
+
+        .whatsapp-icon img {
+            width: 40px; /* Ajuste o tamanho do ícone do WhatsApp conforme necessário */
+            height: 40px;
+        }
+
+        .chat-tooltip {
+            position: fixed;
+            bottom: 90px; /* Ajuste conforme necessário para que fique em cima do ícone */
+            right: 20px; /* Alinhe com o ícone */
+            background: #25D366; /* Cor de fundo verde do WhatsApp */
+            border: 1px solid #1EBE4F; /* Cor da borda (um pouco mais escura que o fundo) */
+            border-radius: 4px;
+            padding: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            display: flex;
+            align-items: center;
+            font-size: 14px;
+            color: #fff; /* Cor do texto */
+            z-index: 999; /* Garante que o tooltip fique acima de outros elementos */
+            white-space: nowrap; /* Garante que o texto não quebre em várias linhas */
+        }
+
+        .chat-tooltip::before {
+            content: "";
+            position: absolute;
+            top: 100%; /* Posição da seta em relação à caixa de texto */
+            right: 20px; /* Ajuste a posição da seta */
+            border-width: 10px;
+            border-style: solid;
+            border-color: #25D366 transparent transparent transparent; /* Cor da seta */
+        }
+
+        .chat-tooltip p {
+            margin: 0;
+            margin-right: 10px; /* Espaço entre o texto e a seta */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand" href="#">
+                <img src="img/logo.png" alt="Logo" class="d-inline-block align-top" style="max-height: 100px;">
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="produtos.html">Produtos</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="#">Peças</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="servicos.html">Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="empresa.html">Sobre nós</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="privacidade.html">Política de Privacidade</a>
+                    </li>
+                </ul>
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="atendimento.html"><i class="fa fa-envelope-open"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-ride="carousel">
+        <ol class="carousel-indicators">
+            <li data-target="#carouselExampleIndicators" data-slide-to="0" class="active"></li>
+            <li data-target="#carouselExampleIndicators" data-slide-to="1"></li>
+        </ol>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <a href="garantia.html">
+                    <img class="d-block w-100" src="img/bannergarantia.png" alt="Mulher relaxando com os olhos fechados, representando a tranquilidade oferecida pela Garantia Estendida Original Electrolux">
+                </a>
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="img/Banner Plustec.png" alt="Banner 2">
+            </div>
+            <div class="carousel-item">
+                <a href="https://www.shopclub.com.br/?utm_source=parcerias&utm_medium=parcerias&utm_campaign=734985w51">
+                    <img class="d-block w-100" src="img/BannerPlustec3.png" alt="Banner promocional do ShopClub destacando descontos e vantagens exclusivas para membros do clube de compras">
+                </a>
+            </div>
+        </div>
+        <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="sr-only">Previous</span>
+        </a>
+        <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="sr-only">Next</span>
+        </a>
+    </div>
+
+    <main class="product-display">
+        <div class="product">
+            <img src="Pecas/lampada.png" alt="">
+            <p>Lâmpada Led E14 Geladeira Electrolux Original 1,4w</p>
+            <p class="preco">R$43,90</p>
+            <a href="https://www.mercadolivre.com.br/lmpada-led-e14-geladeira-electrolux-original-14w/p/MLB21313504?pdp_filters=seller_id:493083414#searchVariation=MLB21313504&position=2&search_layout=stack&type=product&tracking_id=916de351-9f3a-458c-a3e1-611d316d069a"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca2.png" alt="">
+            <p>Motor do Prato Microondas Electrolux 110v Mef41 Mec41 Me18s Mtd30 me21s 64376913</p>
+            <p class="preco">R$43,90</p>
+            <a href="https://www.mercadolivre.com.br/motor-do-prato-microondas-electrolux-110v-mef41-mec41-me18s-mtd30-me21s-64376913/p/MLB36168978?pdp_filters=seller_id:493083414#searchVariation=MLB36168978&position=1&search_layout=stack&type=product&tracking_id=0f861a39-0c0c-42a8-8296-4c12f2574b34"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca3.png" alt="">
+            <p>Chave Seletora Forno Elétrico Electrolux A09501701</p>
+            <p class="preco">R$78,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2690780820-chave-seletora-forno-eletrico-electrolux-a09501701-_JM#position%3D3%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3De240ec7d-7549-4dfd-a3d0-7bd7484f046b"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca4.png" alt="">
+            <p>Placa Potencia Dm84x Electrolux A96969508</p>
+            <p class="preco">R$339,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3669174533-placa-potencia-dm84x-electrolux-a96969508-_JM#position%3D4%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D77a62da0-bd49-45a6-a694-69838ca72dee"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca5.png" alt="">
+            <p>Kit Sensor Termostato E Célula Peltier A12444401 A12444201</p>
+            <p class="preco">R$164,20</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4333907298-kit-sensor-termostato-e-celula-peltier-a12444401-a12444201-_JM#position%3D5%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D547efc7f-15ef-468b-84fc-58811f490fca"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca6.png" alt="">
+            <p>Capa Externa Esmaltada Queimador Electrolux 62603891</p>
+            <p class="preco">R$48,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4333907298-kit-sensor-termostato-e-celula-peltier-a12444401-a12444201-_JM#position%3D5%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D547efc7f-15ef-468b-84fc-58811f490fca"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca7.png" alt="">
+            <p>Chave Seletora Fno Eletrico Electrolux Oe7mb/oe7mx A07811201</p>
+            <p class="preco">R$69,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3889620716-chave-seletora-fno-eletrico-electrolux-oe7mboe7mx-a07811201-_JM#position%3D7%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbaa10112-10d3-43b3-9836-b09e561fc72d"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca8.png" alt="">
+            <p>Conjunto Solenoide 115v A08851401 41675701</p>
+            <p class="preco">R$205,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3709869267-conjunto-solenoide-115v-a08851401-41675701-_JM#position%3D8%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D43df00fc-8a5e-45aa-84c0-f94c5bbb2fba"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca9.png" alt="">
+            <p>Sensor Termostato De Temperatura Electrolux A12444401</p>
+            <p class="preco">R$19,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2131811842-sensor-termostato-de-temperatura-electrolux-a12444401-_JM#position%3D9%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D7503f3be-4e85-410e-a398-90d17d7a2640"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca10.png" alt="">
+            <p>Marcador Nível Sabão Lavadora Electrolux 77491024</p>
+            <p class="preco">R$11,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3569638366-marcador-nivel-sabo-lavadora-electrolux-77491024-_JM#position%3D11%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc76c7e0b-871d-435a-944b-da2c234e0f46"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca11.png" alt="">
+            <p>Rede Sensor Ventilador 127v Refrigerador Electrolux 70292360</p>
+            <p class="preco">R$144,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2133953690-rede-sensor-ventilador-127v-refrigerador-electrolux-70292360-_JM#position%3D12%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D467a64d0-3503-4f8b-9f31-967ada8018fe"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca12.png" alt="">
+            <p>Capa Interruptor Fogão Electrolux 67590234</p>
+            <p class="preco">R$15,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2697863035-capa-interruptor-fogo-electrolux-67590234-_JM#position%3D13%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc4992912-2ad9-40c7-88e3-8db0890b13bb"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca13.png" alt="">
+            <p>Motor Ventilador Refrigerador Electrolux 241854306</p>
+            <p class="preco">R$153,40</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2134916842-motor-ventilador-refrigerador-electrolux-241854306-_JM#position%3D14%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dff21aa90-e327-44ff-b489-88496daa0c40"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca14.png" alt="">
+            <p>Interruptor Porta Refrigerador Electrolux 64484557</p>
+            <p class="preco">R$31,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2134916842-motor-ventilador-refrigerador-electrolux-241854306-_JM#position%3D14%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dff21aa90-e327-44ff-b489-88496daa0c40"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca15.png" alt="">
+            <p>Placa Potência Refrigerador Electrolux 64800637</p>
+            <p class="preco">R$281,60</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2133614954-placa-potncia-refrigerador-electrolux-64800637-_JM#position%3D17%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D760fc460-a605-4cf4-bb38-d22086a4b6a0"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca16.png" alt="">
+            <p>Motor Ventilador Refrigerador Electrolux 64594023</p>
+            <p class="preco">R$124,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2133765889-motor-ventilador-refrigerador-electrolux-64594023-_JM#position%3D18%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D523f48b6-8433-4068-adb6-07544756189f"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca17.png" alt="">
+            <p>Célula Peltier Bebedouro Purificador De Água A12444201</p>
+            <p class="preco">R$142,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2131734933-celula-peltier-bebedouro-purificador-de-agua-a12444201-_JM#position%3D19%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dffcf815e-0306-49dd-88d7-0cc653050794"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca18.png" alt="">
+            <p>Cabo Alimentação 3p/20a/terra Lift Electrolux 64502006</p>
+            <p class="preco">R$40,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2698228537-cabo-alimentaco-3p20aterra-lift-electrolux-64502006-_JM#position%3D20%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc9a56e99-5484-4f28-8cfa-2c993927a282"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca19.png" alt="">
+            <p>Rede Motoventilador Refrigerador Electrolux 70202474</p>
+            <p class="preco">R$119,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2134035296-rede-motoventilador-refrigerador-electrolux-70202474-_JM#position%3D21%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D844ddd98-5ec8-4ed5-9f72-0d95bdcdec14"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca20.png" alt="">
+            <p>Complemento C/pino Dobradiça Inferior Electrolux 72000458</p>
+            <p class="preco">R$195,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2677415737-complemento-cpino-dobradica-inferior-electrolux-72000458-_JM#position%3D23%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dd99d80e0-988f-4176-bddc-b8afae4aa875"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca21.png" alt="">
+            <p>Interruptor Boia Lava Louças Electrolux A08516401 154507001</p>
+            <p class="preco">R$164,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3056067262-interruptor-boia-lava-loucas-electrolux-a08516401-154507001-_JM#position%3D24%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Db0de54a3-d3d1-4f0d-82ce-0bdf7b7f45c9"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca22.png" alt="">
+            <p>Interruptor Tecla Dupla Ação Fogão Electrolux 64503012</p>
+            <p class="preco">R$19,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2674737770-interruptor-tecla-dupla-aco-fogo-electrolux-64503012-_JM#position%3D25%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D47fbcf9a-f4c8-47d7-96b1-3b1114b80aa2"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca23.png" alt="">
+            <p>Kit Junção Secadora Lavadora 17kg Electrolux 80000512</p>
+            <p class="preco">R$119,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2626226859-kit-junco-secadora-lavadora-17kg-electrolux-80000512-_JM#position%3D26%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D021c93c1-ef00-47e9-a3cc-311b372177e6"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca24.png" alt="">
+            <p>Microinterruptor Monitor Microondas Electrolux 64484566</p>
+            <p class="preco">R$9,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2679934784-microinterruptor-monitor-microondas-electrolux-64484566-_JM#position%3D27%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D77103c07-8224-48a1-a199-7f596605b774"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca25.png" alt="">
+            <p>Capa Base Puxador Refrigerador Df56 Df56s A15107801</p>
+            <p class="preco">R$49,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2940867375-capa-base-puxador-refrigerador-df56-df56s-a15107801-_JM#position%3D28%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Da4b5176e-019a-40d4-ad5a-c2ca8f469e96"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca26.png" alt="">
+            <p>Filtro Carvão Ativado Depurador Electrolux E251070 A07685501</p>
+            <p class="preco">R$49,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2699632744-filtro-carvo-ativado-depurador-electrolux-e251070-a07685501-_JM#position%3D29%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Db137adb7-38b0-41f8-a80f-039c3f05ef21"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca27.png" alt="">
+            <p>Placa De Controle Porta Refrigerador Electrolux 64800224</p>
+            <p class="preco">R$69,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2132991777-placa-de-controle-porta-refrigerador-electrolux-64800224-_JM#position%3D30%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D790e618f-6bb8-4dc0-87ce-c517d0ce532c"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca28.png" alt="">
+            <p>Diodo Hv Forno Microondas Electrolux 64980271</p>
+            <p class="preco">R$9,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2678347386-diodo-hv-forno-microondas-electrolux-64980271-_JM#position%3D31%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D89702e26-b006-4735-94f0-43ff284fc5f8"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca29.png" alt="">
+            <p>Dosador Detergente Lava Louça Brastemp Ble24 220v 326032414</p>
+            <p class="preco">R$249,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-1496206118-dosador-detergente-lava-louca-brastemp-ble24-220v-326032414-_JM#position%3D32%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Db19dd77f-8dfe-45ea-8f99-974b6ca05794"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca30.png" alt="">
+            <p>Motor De Lavagem Lava-louças Electrolux Le06a 127v Original</p>
+            <p class="preco">R$650,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4802707948-motor-de-lavagem-lava-loucas-electrolux-le06a-127v-original-_JM#position%3D33%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc297f150-d4a5-497e-a8aa-ec63b25a1bbd"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca31.png" alt="">
+            <p>Agitador Impeller Verde Lavadora Consul 326050970</p>
+            <p class="preco">R$39,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-1466562848-agitador-impeller-verde-lavadora-consul-326050970-_JM#position%3D34%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Df51b2b92-e587-4027-9c09-534263808442"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca32.png" alt="">
+            <p>Sensor De Temperatura Purificador Electrolux A12443601</p>
+            <p class="preco">R$17,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2633266593-sensor-de-temperatura-purificador-electrolux-a12443601-_JM#position%3D35%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D02974840-9ea3-453f-b114-e9e8f2fff394"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca33.png" alt="">
+            <p>Rede Sensor Degelo Refrigerador Electrolux 70295125</p>
+            <p class="preco">R$89,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2132765103-rede-sensor-degelo-refrigerador-electrolux-70295125-_JM#position%3D36%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dd3ce6b57-10ae-49c5-ad92-839411ac7a4f"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca34.png" alt="">
+            <p>Rede Sensor Degelo Refrigerador Electrolux 70295125</p>
+            <p class="preco">R$169,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2969436328-tampa-traseira-forno-eletrico-electrolux-261561600400-_JM#position%3D37%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D5813efd3-d8f0-4c53-b0a1-69fbd12faaae"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca35.png" alt="">
+            <p>Tampa Traseira Forno Elétrico Electrolux 261561600400</p>
+            <p class="preco">R$169,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2969436328-tampa-traseira-forno-eletrico-electrolux-261561600400-_JM#position%3D37%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D5813efd3-d8f0-4c53-b0a1-69fbd12faaae"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca36.png" alt="">
+            <p>Cj Pcb Potência/interface Lava Louças Electrolux A08514401</p>
+            <p class="preco">R$1584,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3056332393-cj-pcb-potnciainterface-lava-loucas-electrolux-a08514401-_JM#position%3D38%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D32a8398c-cf5c-4f97-940f-af605f2acfa6"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca37.png" alt="">
+            <p>Painel De Controle Forno Elétrico Embutir Oe9xt A19156901</p>
+            <p class="preco">R$399,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2907877329-painel-de-controle-forno-eletrico-embutir-oe9xt-a19156901-_JM#position%3D39%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc25acc93-b926-465d-9ddc-989e219a78aa"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca38.png" alt="">
+            <p>Tampa Evaporador Refriger Ss90x Sh90x Electrolux 3018928900</p>
+            <p class="preco">R$669,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2907877329-painel-de-controle-forno-eletrico-embutir-oe9xt-a19156901-_JM#position%3D39%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc25acc93-b926-465d-9ddc-989e219a78aa"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca39.png" alt="">
+            <p>Tampa Basculante Freezer Refrigerador Electrolux 67400849</p>
+            <p class="preco">R$29,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2907877329-painel-de-controle-forno-eletrico-embutir-oe9xt-a19156901-_JM#position%3D39%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dc25acc93-b926-465d-9ddc-989e219a78aa"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca40.png" alt="">
+            <p>Placa Painel Eletronico Electrolux 64800243 Original</p>
+            <p class="preco">R$169,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4710398750-placa-painel-eletronico-electrolux-64800243-original-_JM#position%3D42%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D65386d88-2aba-48df-97ab-9d163b67ca93"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca41.png" alt="">
+            <p>Tampa Evaporador Refriger Ss90x Sh90x Electrolux 3018928900</p>
+            <p class="preco">R$669,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2786294021-tampa-evaporador-refriger-ss90x-sh90x-electrolux-3018928900-_JM#position%3D41%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D86b332c9-ac0a-4214-9c88-106bb120aa6f"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca42.png" alt="">
+            <p>Tampa Basculante Freezer Refrigerador Electrolux 67400849</p>
+            <p class="preco">R$29,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2618518717-tampa-basculante-freezer-refrigerador-electrolux-67400849-_JM#position%3D42%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D5a9ca881-eeb0-4950-ba6b-b9b507a947b4"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca43.png" alt="">
+            <p>Complemento Mangueira Drenagem Lava-seca A08812901 196tam00</p>
+            <p class="preco">R$89,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3292770835-complemento-mangueira-drenagem-lava-seca-a08812901-196tam00-_JM#position%3D43%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D599ecc01-f11b-4c21-8ada-230271c84b74"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca44.png" alt="">
+            <p>Placa Interface Lavalouças Electrolux 670400030433 A07758901</p>
+            <p class="preco">R$460,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3097347311-placa-interface-lavaloucas-electrolux-670400030433-a07758901-_JM#position%3D44%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D23e1fe77-6b64-494b-986d-060d3899a587"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca45.png" alt="">
+            <p>Prateleira Bipartida Traseira Electrolux 77490704</p>
+            <p class="preco">R$79,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2051032346-prateleira-bipartida-traseira-electrolux-77490704-_JM#position%3D45%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D2e0c752a-c9c5-4e55-8006-f86c1fd7781b"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca46.png" alt="">
+            <p>Prateleira Bipartida Traseira Electrolux 77490704</p>
+            <p class="preco">R$179,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2217000023-duto-de-ar-refrigerador-electrolux-70294681-_JM#position%3D46%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Ddf0dc41a-486e-4777-ab5a-b9d5b89f045c"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca47" alt="">
+            <p>Puxador Porta Prata Forno Microondas Electrolux A111438011</p>
+            <p class="preco">R$62,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3249453049-puxador-porta-prata-forno-microondas-electrolux-a11143801-_JM#position%3D47%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D128928c6-b1cc-4e75-9fdb-479b6df819c5"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca48.png" alt="">
+            <p>Avental Inox Lavadora De Louças Electrolux 30110021</p>
+            <p class="preco">R$174,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3142719266-avental-inox-lavadora-de-loucas-electrolux-30110021-_JM#position%3D48%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dfce34acb-b277-45ce-bdfb-753de242cc8e"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca49.png" alt="">
+            <p>Caixa Controle Dw49x 70294755</p>
+            <p class="preco">R$131,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4803574278-caixa-controle-dw49x-70294755-_JM#position%3D49%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dab907404-235c-4cfa-93c4-138df3369b93"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca50.png" alt="">
+            <p>Placa Potencia Fogão Electrolux 70201958/a99938310</p>
+            <p class="preco">R$390,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-4979302520-placa-potencia-fogo-electrolux-70201958a99938310-_JM#position%3D50%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dced47cae-de04-4982-9c91-3d4b6ceb10ec"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca51.png" alt="">
+            <p>Anel Indicador Temperatura Fogão Electrolux A16699101</p>
+            <p class="preco">R$17,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3201788842-anel-indicador-temperatura-fogo-electrolux-a16699101-_JM#position%3D1%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Ddd2c7c08-93e4-459e-a539-61657b1bb5ab"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca52.png" alt="">
+            <p>Cj Módulo Velas Ignição Cooktop Gci65 Electrolux 04446087</p>
+            <p class="preco">R$599,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2663358626-cj-modulo-velas-ignico-cooktop-gci65-electrolux-04446087-_JM#position%3D2%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dd5a06c00-7530-486c-9933-127045da2b3c"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca53.png" alt="">
+            <p>Conjunto Válvula Drenagem Lava Louças Electrolux A07935401</p>
+            <p class="preco">R$545,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3494551248-conjunto-valvula-drenagem-lava-loucas-electrolux-a07935401-_JM#position%3D3%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D35d20796-94ed-457b-b915-9f27d72f602b"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca54.png" alt="">
+            <p>Conj Regulador/mang Fogão Electrolux 80000037 A10763101</p>
+            <p class="preco">R$531,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3188982617-conj-reguladormang-fogo-electrolux-80000037-a10763101-_JM#position%3D4%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D8fac265b-8404-4deb-9752-73baacab996e"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca55.png" alt="">
+            <p>Dobradiça Inferior Forno Elétrico Electrolux A19156601</p>
+            <p class="preco">R$505,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3204281760-dobradica-inferior-forno-eletrico-electrolux-a19156601-_JM#position%3D5%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dd15d7269-0efe-45fb-8d5a-25fe37cf3d0a"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca55.png" alt="">
+            <p>Dobradiça Inferior Forno Elétrico Electrolux A19156601</p>
+            <p class="preco">R$505,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3204281760-dobradica-inferior-forno-eletrico-electrolux-a19156601-_JM#position%3D5%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dd15d7269-0efe-45fb-8d5a-25fe37cf3d0a"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca56.png" alt="">
+            <p>Contr Eletr Elem Triplo C/por Fogão Electrolux A08958201</p>
+            <p class="preco">R$482,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3055714007-contr-eletr-elem-triplo-cpor-fogo-electrolux-a08958201-_JM#position%3D6%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Db29836cc-8676-4930-84a5-a28a6c390024"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca57.png" alt="">
+            <p>Placa Interface Completa Lavadora Brastemp Bws23a W10257140</p>
+            <p class="preco">R$459,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2103751485-placa-interface-completa-lavadora-brastemp-bws23a-w10257140-_JM#position%3D7%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D07f1bbbb-f5ba-43ec-928b-af1e1a0bfa14"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca58.png" alt="">
+            <p>Dobradiça Superior Forno Elétrico Electrolux A19156701</p>
+            <p class="preco">R$415,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3382009852-dobradica-superior-forno-eletrico-electrolux-a19156701-_JM#position%3D8%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Ded7895af-f63a-4889-8a1a-c7b06041188c"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca59.png" alt="">
+            <p>Placa Caneta Ultra Somlavadora Electrolux A96710801 70200982</p>
+            <p class="preco">R$404,00</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-3212158666-placa-caneta-ultra-somlavadora-electrolux-a96710801-70200982-_JM#position%3D9%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D527a1601-3f04-49ce-89b6-a11b553f9392"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca60.png" alt="">
+            <p>Guia Deslizante Direita Refrigerador Electrolux 501257010029</p>
+            <p class="preco">R$399,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2616968587-guia-deslizante-direita-refrigerador-electrolux-501257010029-_JM#position%3D10%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3D28dfb4da-0f8a-4a89-91d3-6a698e9b305c"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca61.png" alt="">
+            <p>Placa Controle Coifa Rgi36 Electrolux 2012cnr A08064301</p>
+            <p class="preco">R$349,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2715274762-placa-controle-coifa-rgi36-electrolux-2012cnr-a08064301-_JM#position%3D11%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbecca646-6dc5-42e8-8fe9-82fd2afdb208"><button>Comprar</button></a>
+        </div>
+        <div class="product">
+            <img src="Pecas/peca61.png" alt="">
+            <p>Placa Controle Coifa Rgi36 Electrolux 2012cnr A08064301</p>
+            <p class="preco">R$349,90</p>
+            <a href="https://produto.mercadolivre.com.br/MLB-2715274762-placa-controle-coifa-rgi36-electrolux-2012cnr-a08064301-_JM#position%3D11%26search_layout%3Dstack%26type%3Ditem%26tracking_id%3Dbecca646-6dc5-42e8-8fe9-82fd2afdb208"><button>Comprar</button></a>
+        </div>
+    </main>
+
+    <div class="chat-tooltip">
+        <p>Central de Atendimento</p>
+        <div class="whatsapp-icon" onclick="window.location.href='https://api.whatsapp.com/send/?phone=5511993756900&text&type=phone_number&app_absent=0';">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/WhatsApp.svg/1024px-WhatsApp.svg.png" alt="WhatsApp">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section about">
+                <h2>Sobre nós</h2>
+                <p>Profissionais altamente capacitados e qualificados para a função.</p>
+            </div>
+            <div class="footer-section links">
+                <h2>Links Rápidos</h2>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="https://api.whatsapp.com/send/?phone=5511993756900&text&type=phone_number&app_absent=0">Peças</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                    <li><a href="empresa.html">Sobre nós</a></li>
+                    <li><a href="privacidade.html">Política de Privacidade</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact">
+                <h2>Contato</h2>
+                <p><a href="mailto:plustec@plustec.com.br">plustec@plustec.com.br</a></p>
+                <p>Telefone: (11) 5073-3399 | 5589-3788</p>
+                <p>Endereço: Rua Ribeiro Lacerda 58, Jardim da Saúde</p>
+                <iframe class="iframe-map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3655.5468737381366!2d-46.622050424889046!3d-23.620578478759093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5b09b14db133%3A0x18a8b1e1ae62f2a3!2sPlustec%20Com%C3%A9rcio%20Servi%C3%A7os%20T%C3%A9cnicos!5e0!3m2!1spt-PT!2sbr!4v1721307815207!5m2!1spt-PT!2sbr" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="footer-section social">
+                <h2>Siga-nos</h2>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/plustec.com.br/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://api.whatsapp.com/send/?phone=5511993756900&text&type=phone_number&app_absent=0"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://www.instagram.com/plustecassistencia/"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; Plustec Comércio e Serviços Técnicos Ltda 2024 | Todos os direitos reservados<br>
+        </div>
+        <div class="footer-section links">
+            <center>Desenvolvido por <a href="https://www.instagram.com/gj_techno/">GJ Tech</a></center>
+    </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
